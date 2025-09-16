@@ -17,7 +17,6 @@ I have been working as Full Stack developer for 2 years at Wipro and currently p
 * 🌍  I'm based in Boston
 * 🖥️  See my portfolio at [Portfolio](https://shyam2520.github.io/)
 * ✉️  You can contact me at [shyam2562000@gmail.com](mailto:shyam2562000@gmail.com)
-* 🚀  I'm currently working on [JAAW](http://jaaw-official.onrender.com/)
 * 🧠  I'm learning WebRTC and Cloud Computing
 * 🤝  I'm open to collaborating on any ideas which inspire me
 * ⚡  I love food way too much than for a normal human.
