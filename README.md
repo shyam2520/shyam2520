@@ -3,7 +3,7 @@
 <h1 align="center"><b>Hi , I'm Shyam Sundar Mylai </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <!--  -->
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&center=true&vCenter=true&width=520&lines=SDE+Intern+%40+LG+Energy+Solutions+Vertech;Grad+Student+%40+Northeastern+University;Ex+-+SDE+%40+Wipro+Limited+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&center=true&vCenter=true&width=520&lines=Ex-SDE+Intern+%40+LG+Energy+Solutions+Vertech;Grad+Student+%40+Northeastern+University;Ex+-+SDE+%40+Wipro+Limited+" alt="Typing SVG" /></a>
 </p>
 
 <!-- Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Shyam Sundar 
