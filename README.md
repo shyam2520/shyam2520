@@ -9,10 +9,9 @@
 <!-- Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Shyam Sundar 
 ==================================================================================================================================== -->
 
-Full stack Developer
+Full Stack Developer
 --------------------
-
-I have been working as Full Stack developer for 2 years at Wipro and currently pursuing my Masters at Northeastern University. I am very passionate about computers and always was open to deep dive to new tech in the industry
+Recent grad student @Northeastern University, worked as SDE intern @LG Energy for 8 Months & 2 years @Wipro Limited as a full-stack developer.
 
 * 🌍  I'm based in Boston
 * 🖥️  See my portfolio at [Portfolio](https://shyam2520.github.io/)
@@ -34,9 +33,17 @@ I have been working as Full Stack developer for 2 years at Wipro and currently p
 <p align="left"> <a href="https://www.github.com/shyam2520" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/shyam_mylai" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/shyam-sundar-mylai/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
 
 
-<!-- <b>My GitHub Stats</b> -->
+### GitHub Stats
+
+<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=34809629" target="_blank" style="display: block" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=34809629&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @shyam2520" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=34809629&image_size=auto&color_scheme=light" width="771" height="auto">
+  </picture>
+</a>
 
 
+### Leetcode
 ![LeetCode Stats](https://leetcard.jacoblin.cool/LowSpecGamer?theme=dark&font=Tulpen%20One&ext=heatmap)
 
 <!-- <a href="https://github.com/shyam2520" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shyam2520&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a> -->
