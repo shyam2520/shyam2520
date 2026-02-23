@@ -14,8 +14,8 @@ About
 Recent grad student @Northeastern University, worked as SDE intern @LG Energy for 8 Months & 2 years @Wipro Limited as a full-stack developer.
 
 * 🌍  I'm based in Boston
-* 🖥️  See my portfolio at [Portfolio](https://shyam2520.github.io/)
-* ✉️  You can contact me at [shyam2562000@gmail.com](mailto:shyam2562000@gmail.com)
+* 🖥️  See my portfolio at [Portfolio](https://shyam2520.netlify.app/)
+* ✉️  You can contact me at [shyam.mylai@gmail.com](mailto:shyam.mylai@gmail.com)
 * 🧠  I'm learning WebRTC and Cloud Computing
 * 🤝  I'm open to collaborating on any ideas which inspire me
 * ⚡  I love food way too much than for a normal human.
